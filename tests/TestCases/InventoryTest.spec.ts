@@ -95,7 +95,7 @@ test.describe('Inventory Page', () => {
         const cartItemName = page.locator('.inventory_item_name');
 
         // xác nhận mapping tên sản phẩm
-        await expect(inventoryItemName.textContent()).toBe(cartItemName.textContent());
+        await expect(await inventoryItemName.textContent()).toBe(await cartItemName.textContent());
         
     })
 })
